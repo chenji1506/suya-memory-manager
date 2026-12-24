@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+rules.json
+config.yaml
+SOUL.md
+USER.md
+MEMORY.md
+backups/
+reports/
+.venv/
